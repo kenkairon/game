@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Swarm</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="vignette"></div>
+<div id="hud">
+  <div class="bars"><div class="bar" id="hp"><i></i></div><div class="bar" id="xp"><i></i></div></div>
+  <div class="st"><span id="lv">1<small>Nivel</small></span><span id="tm">0:00<small>Tiempo</small></span><span id="kl">0<small>Bajas</small></span></div>
+</div>
+<div class="ov" id="menu">
+  <img src="assets/ship.svg" class="logo" alt="">
+  <h1>NEON SWARM</h1>
+  <p>Sobrevive al enjambre. Tu nave dispara sola: tú decides dónde moverte. Recoge cristales, sube de nivel y construye tu combo.</p>
+  <button class="btn" id="play" disabled>Cargando…</button>
+  <p class="tip">WASD / flechas · en móvil arrastra el dedo · M silencia el sonido</p>
+  <p class="tip" id="best"></p>
+</div>
+<div class="ov hide" id="lvl"><h2>¡Subiste de nivel!</h2><p>Elige una mejora</p><div class="cards" id="cards"></div></div>
+<div class="ov hide" id="over"><h2>Has caído</h2><div class="big" id="sc">0:00</div><p id="sd"></p><button class="btn" id="again">Reintentar</button></div>
+<script src="js/config.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
