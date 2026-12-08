@@ -5,7 +5,7 @@ frontend:
   phases:
     build:
       commands:
-        - echo "Publicando sitio HTML estatico"
+        - echo "Publicando sitio HTML estaticos"
 
   artifacts:
     baseDirectory: .
