@@ -3,11 +3,9 @@ version: 1
 
 frontend:
   phases:
-    preBuild:
-      commands: []
     build:
       commands:
-        - echo "Publicando juego HTML, CSS y JavaScript"
+        - echo "Publicando sitio HTML estatico"
 
   artifacts:
     baseDirectory: .
